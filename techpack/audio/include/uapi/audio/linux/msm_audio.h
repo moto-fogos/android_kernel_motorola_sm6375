@@ -477,4 +477,9 @@ struct msm_adm_event_data {
 	struct module_info_data mod_info;
 	__u8 payload[0];
 };
+
+#ifndef IOCTL_MAP_PHYS_ADDR
+#define IOCTL_MAP_PHYS_ADDR _IOW(AUDIO_IOCTL_MAGIC, 97, int)
+#define IOCTL_UNMAP_PHYS_ADDR _IOW(AUDIO_IOCTL_MAGIC, 98, int)
+#endif
 #endif
