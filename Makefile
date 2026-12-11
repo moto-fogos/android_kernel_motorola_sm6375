@@ -1231,6 +1231,7 @@ ext-mod-dirs := \
 	$(ext-mod-dir)/qcom/opensource/graphics-kernel \
 	$(ext-mod-dir)/qcom/opensource/securemsm-kernel \
 	$(ext-mod-dir)/qcom/opensource/securemsm-kernel/smmu-proxy \
+	$(ext-mod-dir)/qcom/opensource/video-driver \
 	$(ext-mod-dir)/qcom/opensource/video-driver/legacy
 ext-mod-dirs := $(subst $(srctree)/,,$(ext-mod-dirs))
 
